@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from models.database import init_db; init_db\\(\\); print\\(''Database initialized successfully''\\)\")",
+      "Bash(python -c \"import flask; print\\(''Flask version:'', flask.__version__\\)\")",
+      "Bash(python app.py)",
+      "Bash(curl -s http://localhost:5000/api/health)",
+      "Bash(curl -s http://127.0.0.1:5000/api/health)",
+      "Bash(curl -s http://127.0.0.1:5000/api/health/)",
+      "Bash(curl -v http://127.0.0.1:5000/api/health)",
+      "Bash(python -c \":*)",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/analysis/chan/000001\")",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/analysis/turtle/000001\")",
+      "Bash(curl -s -I \"http://127.0.0.1:5000/api/analysis/chan/000001\")",
+      "Bash(curl -s http://localhost:5000/api/analysis/chan/000001)",
+      "Bash(curl -s http://127.0.0.1:5000/api/stocks)",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/000001/prices?limit=5\")",
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/000001/prices?limit=20\")",
+      "Bash(curl -sI \"https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js\")",
+      "Bash(curl -sI \"https://unpkg.com/lightweight-charts@4.0.0/dist/lightweight-charts.standalone.production.js\")",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/000001/prices?limit=60\")",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/688548/prices?limit=5\")",
+      "Read(//f/ai-learning/daily_stock_analysis/daily_stock_analysis/data_provider/**)",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/600519/prices?limit=3\")",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/stocks/600519/prices\")",
+      "Bash(rm -f f:/SA/financial_analyzer/data/stocks.db)",
+      "Bash(python -c \"from models.database import init_db; init_db\\(\\); print\\(''DB reinitialized''\\)\")",
+      "Bash(sqlite3 ../data/stocks.db \"SELECT * FROM daily_prices WHERE code=''600519'' ORDER BY date DESC LIMIT 3;\")",
+      "Bash(curl -s \"http://127.0.0.1:5000/api/analysis/indicators/600519\")",
+      "Bash(python run.py)"
+    ]
+  }
+}

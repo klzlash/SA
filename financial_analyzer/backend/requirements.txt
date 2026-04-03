@@ -1,0 +1,24 @@
+# Web框架
+Flask==3.0.0
+Flask-CORS==4.0.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 金融数据
+akshare>=1.13.0
+
+# 文本处理
+jieba>=0.42.1
+
+# 数据库
+sqlalchemy>=2.0.0
+
+# 工具
+python-dateutil>=2.8.0
+requests>=2.31.0
+lxml>=4.9.0
+
+# 开发/测试
+pytest>=7.4.0
